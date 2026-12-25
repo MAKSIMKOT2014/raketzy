@@ -8,7 +8,7 @@ window.CONTEXT_OPTIONS = {
     'deviceTypes': [`webgpu`],
     'powerPreference': "high-performance"
 };
-window.SCRIPTS = [ 323611095, 323623739, 323711358, 323744489, 323916788, 323917186 ];
+window.SCRIPTS = [ 323611095, 323623739, 323711358, 323744489, 323917186 ];
 window.CONFIG_FILENAME = "config.json";
 window.INPUT_SETTINGS = {
     useKeyboard: true,
